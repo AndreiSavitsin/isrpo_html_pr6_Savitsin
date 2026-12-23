@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    padding: 15px;
+}
+
+@keyframes move-and-color {
+    From {
+        
+    }
+    To {
+        background-color: blue;
+        transform: translateX(100px) translateY(100px);
+    }
+}
+
+@keyframes load {
+    From {
+        opacity: 50%;
+    }
+    To {
+        opacity: 100%;
+        transform: translateY(-100px);
+    }
+}
+
+@keyframes animBtn {
+    From, To {
+        
+    }
+    50% {
+        transform: scale(120%);
+    }
+}
+
+.container {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    margin: 15px;
+    animation: move-and-color 2s;
+}
+
+.card {
+    position: absolute;
+    left: 500px;
+    top: 100px;      
+}
+
+img {
+    animation: load 2s forwards;
+    animation-delay: 0.3s;
+}
+
+h3 {
+    animation: load 2s forwards;
+    animation-delay: 0.5s;
+}
+
+p {
+    animation: load 2s forwards;
+    animation-delay: 0.7s;
+}
+
+button {
+    animation: animBtn 2s infinite;    
+    animation-delay: 0.9s;        
+}
+
+.contBtn {
+    animation: load 2s forwards;    
+    animation-delay: 0.9s;        
+}
